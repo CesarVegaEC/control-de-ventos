@@ -1,0 +1,40 @@
+PASS No escanea antes de activar sesión
+PASS Sesión lista permite lectura
+PASS Un QR pausa y no genera una segunda operación
+PASS Sin confirmación bloquea aceptación, nueva lectura y validación manual
+PASS Pendiente cifrada restaurada tiene prioridad sobre resultado anterior
+PASS Aceptar solo reconoce una vez y vuelve a permitir cámara
+PASS Consulta manual pausa cámara
+PASS Botón manual inicia una sola operación
+PASS Resultado manual requiere aceptación
+PASS Ingreso confirmado permite verde
+PASS Salida manual confirmada permite verde
+PASS Código sin aprobación nunca autoriza
+PASS Respuesta de modo diferente nunca autoriza
+PASS Reingreso rechazado nunca autoriza
+PASS Desbloqueo no equivale a ingreso
+PASS Consultar número no autoriza
+PASS URL fija exacta
+PASS HTTP rechazado
+PASS Otra API rechazada
+PASS Pendiente antigua conserva su origen
+PASS Pendiente sin origen nunca se vincula automáticamente
+PASS Origen guardado prevalece sobre la URL nueva
+PASS Se bloquea reenviar pendiente a otra API
+PASS 00003 usa los bytes PNG originales y sus dimensiones sin regenerar
+PASS PNG original íntegro y decodificado permite confirmación visual
+PASS Sin imagen no se habilita confirmación
+PASS Descarga o decodificación fallida bloquea confirmación
+PASS Imagen de otra manilla no permite confirmar
+PASS Hash distinto no permite confirmar
+PASS Imagen ausente, truncada o diferente se rechaza
+PASS Imagen ausente, truncada o diferente se rechaza
+PASS Imagen ausente, truncada o diferente se rechaza
+PASS Imagen ausente, truncada o diferente se rechaza
+PASS Dimensiones ajenas al original bloquean confirmación
+PASS Número sin ceros no se asocia a una imagen
+PASS Aceptar no repite el QR que continúa en cámara
+PASS Otro QR sensible a mayúsculas puede validarse de inmediato
+PASS No se libera el mismo QR por solo dos cuadros vacíos
+PASS Retirar y volver a mostrar el QR permite otro ciclo
+SUCCESS 39 comprobaciones cliente/QR
