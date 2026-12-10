@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SHELIAK-EVENTOS · Control de manillas</title><script src="theme.js?v=20261130-2"></script><link rel="stylesheet" href="style.css?v=20261130-2"><script src="app.js?v=20261130-3" defer></script></head>
+<body>
+<header><a href="./" class="brand"><span class="mark" aria-hidden="true">S</span><span class="brand-copy"><span>SHELIAK-EVENTOS</span><small>RSV fiestas de Quito</small></span></a><div class="header-actions"><button type="button" id="theme-toggle" class="secondary">Tema oscuro</button><div id="session"></div></div></header>
+<main>
+<section id="login" class="login card">
+<p class="eyebrow">OPERACIÓN CONECTADA</p><h1>Cada manilla.<br>Cada movimiento.</h1><p class="muted">Entrega y control de acceso con confirmación del servidor.</p>
+<form id="login-form"><label>Usuario individual<input name="username" autocomplete="username" required maxlength="80"></label><label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label><button>Iniciar sesión <span>→</span></button></form><p class="hint">El acceso requiere HTTPS y una IP pública autorizada.</p>
+</section>
+<section id="workspace" hidden>
+<div class="heading"><div><p class="eyebrow">CENTRO DE OPERACIONES</p><h1>Control de manillas</h1></div><button id="refresh" class="secondary">Actualizar</button></div>
+<p id="operator-note" hidden class="hint">Puedes registrar entregas de manillas aquí y escanear entradas y salidas desde la APK.</p>
+<div id="operations" hidden>
+<div class="stats" data-admin-only hidden><article><span>Manillas del lote</span><strong id="total">—</strong></article><article><span>Entregadas</span><strong id="assigned">—</strong></article><article class="accent"><span>Dentro del evento</span><strong id="inside">—</strong></article></div>
+<nav aria-label="Secciones del panel"><button data-tab="delivery" class="selected">01 · Entrega</button><button data-tab="search" data-admin-only hidden>02 · Consulta y auditoría</button><button data-tab="import" data-admin-only hidden>03 · Lote inicial</button><button data-tab="users" data-admin-only hidden>04 · Usuarios</button></nav>
+<section data-section="delivery" class="card">
+<div class="section-title"><div><p class="eyebrow">ASIGNACIÓN POR NÚMERO IMPRESO</p><h2>Registrar entrega</h2></div><span class="pill">Asignación única</span></div>
+<form id="assign-form"><div class="grid"><label>Cédula del comprador<input name="identity" inputmode="numeric" pattern="[0-9]{6,20}" required maxlength="20" autocomplete="off"></label><label>Nombre del comprador<input name="name" required maxlength="120" autocomplete="off"></label></div>
+<div class="availability-heading"><div><h3>Próximas manillas disponibles</h3><p class="hint" id="availability-status" role="status">Cargando disponibilidad…</p></div><button type="button" id="refresh-available" class="secondary">Actualizar lista</button></div>
+<fieldset id="available-fieldset" aria-describedby="availability-help" disabled><legend>Selecciona las manillas que vas a entregar</legend><div id="available-bands" class="band-options"></div></fieldset>
+<p class="hint" id="availability-help">Se muestran hasta 15 números sin asignar, de menor a mayor. La disponibilidad se confirma al entregar.</p><p id="selection-count" class="hint" aria-live="polite">0 manillas seleccionadas</p>
+<button id="assign-submit" data-mutation disabled>Confirmar entrega <span>→</span></button></form>
+</section>
+<section data-section="search" class="card" hidden>
+<p class="eyebrow">TITULARIDAD Y TRAZABILIDAD</p><h2>Consultar una manilla</h2><form id="search-form" class="inline"><label>Número impreso<input name="number" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="00001" required></label><button>Buscar</button></form><div id="band"></div><div id="history"></div><button id="more-history" class="secondary" hidden>Cargar historial anterior</button><p class="hint">Todos los horarios se muestran en UTC. El desbloqueo por cédula y motivo se realiza también desde la APK administrativa.</p>
+</section>
+<section data-section="import" class="card" hidden>
+<p class="eyebrow">INVENTARIO INICIAL</p><h2>Importar 1.000 manillas</h2><p>CSV UTF-8 con cabecera <code>number,qr</code>. Números de cinco dígitos y QR de 1 a 6 letras o números; se distinguen mayúsculas de minúsculas.</p><form id="import-form"><label>Archivo CSV<input id="csv" type="file" accept=".csv,text/csv" required></label><p id="csv-info" class="hint">El servidor validará todas las filas antes de guardar.</p><button data-mutation>Validar e importar lote</button></form>
+</section>
+<section data-section="users" class="card" hidden>
+<p class="eyebrow">CUENTAS INDIVIDUALES</p><h2>Equipo de operación</h2><form id="user-form"><div class="grid"><label>Usuario<input name="username" pattern="[A-Za-z0-9_.-]{3,80}" required maxlength="80" autocomplete="off"></label><label>Nombre<input name="name" required maxlength="120"></label><label>Contraseña inicial<input name="password" type="password" minlength="12" maxlength="72" required autocomplete="new-password"></label><label>Perfil<select name="role"><option value="operator">Operador</option><option value="admin">Administrador</option></select></label></div><button data-mutation>Crear cuenta</button></form><div id="users-list"></div>
+</section>
+</div></section>
+<aside id="pending" class="pending" hidden><strong>Sin confirmación del servidor</strong><p>No repitas la operación con otro identificador. Reintenta la solicitud guardada.</p><button id="retry">Reintentar la misma operación</button></aside>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+</main><footer>SHELIAK-EVENTOS <span>Supplytechnologyec</span></footer>
+</body></html>
