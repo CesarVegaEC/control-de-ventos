@@ -1,0 +1,29 @@
+.tools/
+android/.gradle/
+android/local.properties
+android/app/build/
+server/config.php
+tests/runtime/
+*.jks
+
+# Configuración, credenciales y firma privadas
+.env
+.env.*
+!.env.example
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.log
+
+# Paquetes generados, datos del evento y lotes privados de acceso
+dist/
+correcciones/
+server/private/qr-originals/
+examples/manillas-originales.csv
+
+# Otros resultados locales de compilación
+android/build/
+android/.kotlin/
+*.class
