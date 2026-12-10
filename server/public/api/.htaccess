@@ -1,0 +1,9 @@
+# Apache 2.4. Sustituir IPs de documentación por IPs REALES antes de habilitar.
+# Este filtro se ejecuta ANTES del handler PHP, incluido login y rutas inexistentes.
+Require ip 203.0.113.10
+Options -Indexes
+LimitRequestBody 150000
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ - [F,L]
