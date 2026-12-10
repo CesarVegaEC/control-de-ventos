@@ -1,0 +1,15 @@
+{
+  "original_files": 1000,
+  "decoded_against_csv": true,
+  "database_fixture_verified": true,
+  "production_database_verified": false,
+  "number": "00003",
+  "qr": "7D4AhZ",
+  "png_bytes": 570,
+  "width": 580,
+  "height": 580,
+  "sha256": "0961498e9480fb686a18c56636655aadffbc67ca8252fa270f7366df29bce17d",
+  "served_bytes_identical": true,
+  "panel_files_unchanged": true,
+  "layout_checks": "estructura y código; render Android pendiente"
+}

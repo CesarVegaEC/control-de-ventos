@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-27T05:25:01.304Z",
+  "database": "11.4.5-MariaDB",
+  "passed": 17,
+  "tests": [
+    "Inicio de sesión individual y credenciales incorrectas",
+    "Bloqueo por IP de origen no autorizada en login y consulta",
+    "Importación inválida no guarda filas; valida la última fila",
+    "Lote de 1000, ceros iniciales y QR distintos por mayúsculas",
+    "Permisos API: operador no importa, asigna, busca, desbloquea ni administra",
+    "Asignación múltiple atómica por número; no se asigna dos veces",
+    "QR desconocido, no asignada y distinción exacta de mayúsculas",
+    "Reingreso rechazado con hora y punto; salida repetida devuelve Fuera",
+    "Tres ciclos completos de entrada y salida",
+    "Dos conexiones simultáneas: exactamente un ingreso aprobado",
+    "Pérdida de respuesta: reintento devuelve resultado idéntico y una auditoría",
+    "Reintentos simultáneos con mismo UUID producen un solo movimiento",
+    "Fallo de auditoría revierte estado y operación; reintento posterior seguro",
+    "Desbloqueo: cédula incorrecta, motivo vacío, cédula correcta y reingreso",
+    "Historial conserva actor, hora, punto, motivo y estados; no expone cédula",
+    "Asignación simultánea por administradores: entrega única",
+    "Logout revoca la cuenta autenticada y tokens son individuales"
+  ],
+  "audit_rows": 32,
+  "scope": "API PHP y transacciones InnoDB reales; dos procesos HTTP independientes. TLS simulado en fixture local. IP de origen local real 127.0.0.2 rechazada por PHP. Apache, HTTPS público y Android por datos móviles pendientes de infraestructura."
+}

@@ -1,0 +1,1 @@
+OK: 1000 PNG decodificados, contenido idéntico al CSV y copias byte a byte. 00003=7D4AhZ

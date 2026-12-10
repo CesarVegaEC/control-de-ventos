@@ -1,0 +1,10 @@
+PASS título: exactamente dos renglones explícitos y textos exactos, sin ellipsis
+PASS access: etiqueta y selector en una fila, selector ocupa el espacio restante
+PASS mode: etiqueta y selector en una fila, selector ocupa el espacio restante
+PASS estructura a 320dp: selector dispone de 174dp a la derecha
+PASS estructura a 360dp: selector dispone de 214dp a la derecha
+PASS estructura a 480dp: selector dispone de 334dp a la derecha
+PASS altura: 52dp normales; solo Aceptar usa 104dp, con texto centrado
+PASS imagen: PNG decodificado sin muestreo, proporciones y márgenes conservados; sin regeneración ni recorte
+PASS Aceptar: no contiene envío de movimientos
+NOTA: comprobación estructural y de código, sin renderizado en un Android físico.

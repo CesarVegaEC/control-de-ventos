@@ -1,0 +1,22 @@
+{
+  "installed_on_device": false,
+  "compatible_metadata": true,
+  "original_00003_sha256": "0961498e9480fb686a18c56636655aadffbc67ca8252fa270f7366df29bce17d",
+  "previous": {
+    "min_sdk": 23,
+    "package": "com.umbral.event",
+    "certificate_sha256": "1ccefe2bd396481527a044d46c14a7964aba3c8a9a3fb6e9c3abf01167ebedac",
+    "version_name": "1.1",
+    "version_code": 2
+  },
+  "checked_at": "2026-12-01T05:25:52.2097914+00:00",
+  "current": {
+    "min_sdk": 23,
+    "package": "com.umbral.event",
+    "certificate_sha256": "1ccefe2bd396481527a044d46c14a7964aba3c8a9a3fb6e9c3abf01167ebedac",
+    "version_name": "1.2",
+    "version_code": 3
+  },
+  "api_fixed_url": "https://api3.supplytechnologyec.com/api/index.php",
+  "apk_sha256": "b61c85b7a521cd8fcdf7f4ac947fbf52f8a60893c7c46f42e710b8714ebc2ed1"
+}
